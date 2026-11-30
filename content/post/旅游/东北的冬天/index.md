@@ -27,7 +27,7 @@ math: false
 
 ### 雪岭
 
-<div style="display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:24px 0;">
+<div style="display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:24px 0; align-items:start;">
   <figure style="margin:0;">
     <img src="asserts/snow_ridge/forest.jpg" alt="雪岭的林子" style="width:100%; height:220px; object-fit:cover; border-radius:6px; display:block;">
     <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">雪岭的林子</figcaption>
@@ -52,17 +52,13 @@ math: false
     <img src="asserts/snow_ridge/reindeer.jpg" alt="驯鹿" style="width:100%; height:220px; object-fit:cover; border-radius:6px; display:block;">
     <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">雪岭的驯鹿</figcaption>
   </figure>
-  <figure style="margin:0; grid-column:2 / 3;">
-    <img src="asserts/长白山/snow-ground.jpg" alt="雪地与枯枝" style="width:100%; height:220px; object-fit:cover; border-radius:6px; display:block;">
-    <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">空下来的雪地，只剩枯枝</figcaption>
-  </figure>
 </div>
 
 ### 北坡
 
 北坡是长白山开发最成熟的一条线，换乘、栈道、瀑布都在这一路。
 
-<div style="display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:24px 0;">
+<div style="display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:24px 0; align-items:start;">
   <figure style="margin:0;">
     <img src="asserts/长白山/shuttle-view.jpg" alt="换乘点" style="width:100%; height:220px; object-fit:cover; border-radius:6px; display:block;">
     <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">雪峰下的换乘点</figcaption>
@@ -111,9 +107,13 @@ math: false
     <img src="asserts/长白山/boardwalk-queue.jpg" alt="栈道排队" style="width:100%; height:220px; object-fit:cover; border-radius:6px; display:block;">
     <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">栈道上排队的人</figcaption>
   </figure>
-  <figure style="margin:0; grid-column:2 / 3;">
+  <figure style="margin:0;">
     <img src="asserts/长白山/selfie.jpg" alt="雪谷边自拍" style="width:100%; height:220px; object-fit:cover; border-radius:6px; display:block;">
     <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">雪谷边上的一张自拍</figcaption>
+  </figure>
+  <figure style="margin:0;">
+    <img src="asserts/长白山/snow-ground.jpg" alt="冻住的湖面" style="width:100%; height:220px; object-fit:cover; border-radius:6px; display:block;">
+    <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">湖面冻住了，雪盖在上面</figcaption>
   </figure>
 </div>
 
@@ -134,7 +134,7 @@ math: false
 
 它是中国最大的火山堰塞湖——一万年前火山喷出的熔岩把河道堵死，水漫上来，就成了湖。冬天湖面封冻，吊水楼瀑布冻成一整片冰瀑，落日时是粉色的。
 
-<div style="display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:24px 0;">
+<div style="display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:24px 0; align-items:start;">
   <figure style="margin:0;">
     <img src="asserts/镜泊湖/lake-pier.jpg" alt="镜泊湖湖面" style="width:100%; height:220px; object-fit:cover; border-radius:6px; display:block;">
     <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">湖面浮桥与岩壁小亭</figcaption>
@@ -171,25 +171,25 @@ math: false
 
 从一座城到另一座城，动辄三四个小时。车窗起雾，擦一下，外面是一整片白。
 
-<div style="display:grid; grid-template-columns:repeat(2,1fr); gap:10px; margin:24px 0;">
+<div style="display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:24px 0; align-items:start;">
   <figure style="margin:0;">
-    <img src="on_the_way/roadside-stop.jpg" alt="路边歇脚" style="width:100%; height:240px; object-fit:cover; border-radius:6px; display:block;">
+    <img src="on_the_way/roadside-stop.jpg" alt="路边歇脚" style="width:100%; height:220px; object-fit:cover; border-radius:6px; display:block;">
     <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">路边歇脚，天蓝得不像冬天</figcaption>
   </figure>
   <figure style="margin:0;">
-    <img src="on_the_way/cornfield.jpg" alt="车窗外的田野" style="width:100%; height:240px; object-fit:cover; border-radius:6px; display:block;">
+    <img src="on_the_way/cornfield.jpg" alt="车窗外的田野" style="width:100%; height:220px; object-fit:cover; border-radius:6px; display:block;">
     <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">窗外是收割完的玉米地</figcaption>
   </figure>
   <figure style="margin:0;">
-    <img src="on_the_way/straight-road.jpg" alt="长直公路" style="width:100%; height:240px; object-fit:cover; border-radius:6px; display:block;">
+    <img src="on_the_way/straight-road.jpg" alt="长直公路" style="width:100%; height:220px; object-fit:cover; border-radius:6px; display:block;">
     <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">黄线一路铺到天边</figcaption>
   </figure>
   <figure style="margin:0;">
-    <img src="on_the_way/snowy-road.jpg" alt="雪后山路" style="width:100%; height:240px; object-fit:cover; border-radius:6px; display:block;">
+    <img src="on_the_way/snowy-road.jpg" alt="雪后山路" style="width:100%; height:220px; object-fit:cover; border-radius:6px; display:block;">
     <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">雪后的山道，跟着前车慢慢走</figcaption>
   </figure>
-  <figure style="margin:0; grid-column:1 / 3; justify-self:center; width:60%;">
-    <img src="on_the_way/back-seat.jpg" alt="后排看雪路" style="width:100%; height:240px; object-fit:cover; border-radius:6px; display:block;">
+  <figure style="margin:0;">
+    <img src="on_the_way/back-seat.jpg" alt="后排看雪路" style="width:100%; height:220px; object-fit:cover; border-radius:6px; display:block;">
     <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">后排望出去，雪路一直往前</figcaption>
   </figure>
 </div>
@@ -200,7 +200,7 @@ math: false
 
 屋顶上的雪是厚厚一层，边缘垂下来，像被人捏过。这就是传说中的「雪蘑菇」。
 
-<div style="display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:24px 0;">
+<div style="display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:24px 0; align-items:start;">
   <figure style="margin:0;">
     <img src="asserts/snow_country/arrival-night.jpg" alt="夜抵雪乡" style="width:100%; height:220px; object-fit:cover; border-radius:6px; display:block;">
     <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">夜抵雪乡，车灯照着雪</figcaption>
@@ -225,7 +225,7 @@ math: false
     <img src="asserts/snow_country/xuexiang-3.jpg" alt="雪乡" style="width:100%; height:220px; object-fit:cover; border-radius:6px; display:block;">
     <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">传说中的雪蘑菇</figcaption>
   </figure>
-  <figure style="margin:0; grid-column:2 / 3;">
+  <figure style="margin:0;">
     <img src="asserts/snow_country/dog-sled.jpg" alt="狗拉雪橇" style="width:100%; height:220px; object-fit:cover; border-radius:6px; display:block;">
     <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">坐雪圈，让大狗拉一程</figcaption>
   </figure>
