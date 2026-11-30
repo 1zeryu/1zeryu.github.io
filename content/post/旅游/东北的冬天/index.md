@@ -52,6 +52,10 @@ math: false
     <img src="asserts/snow_ridge/reindeer.jpg" alt="驯鹿" style="width:100%; height:220px; object-fit:cover; border-radius:6px; display:block;">
     <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">雪岭的驯鹿</figcaption>
   </figure>
+  <figure style="margin:0; grid-column:2 / 3;">
+    <img src="asserts/长白山/snow-ground.jpg" alt="雪地与枯枝" style="width:100%; height:220px; object-fit:cover; border-radius:6px; display:block;">
+    <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">空下来的雪地，只剩枯枝</figcaption>
+  </figure>
 </div>
 
 ### 北坡
@@ -106,6 +110,10 @@ math: false
   <figure style="margin:0;">
     <img src="asserts/长白山/boardwalk-queue.jpg" alt="栈道排队" style="width:100%; height:220px; object-fit:cover; border-radius:6px; display:block;">
     <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">栈道上排队的人</figcaption>
+  </figure>
+  <figure style="margin:0; grid-column:2 / 3;">
+    <img src="asserts/长白山/selfie.jpg" alt="雪谷边自拍" style="width:100%; height:220px; object-fit:cover; border-radius:6px; display:block;">
+    <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">雪谷边上的一张自拍</figcaption>
   </figure>
 </div>
 
@@ -179,6 +187,10 @@ math: false
   <figure style="margin:0;">
     <img src="on_the_way/snowy-road.jpg" alt="雪后山路" style="width:100%; height:240px; object-fit:cover; border-radius:6px; display:block;">
     <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">雪后的山道，跟着前车慢慢走</figcaption>
+  </figure>
+  <figure style="margin:0; grid-column:1 / 3; justify-self:center; width:60%;">
+    <img src="on_the_way/back-seat.jpg" alt="后排看雪路" style="width:100%; height:240px; object-fit:cover; border-radius:6px; display:block;">
+    <figcaption style="font-size:0.8em; color:#888; text-align:center; margin-top:6px;">后排望出去，雪路一直往前</figcaption>
   </figure>
 </div>
 
