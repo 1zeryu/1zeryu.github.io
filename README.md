@@ -16,11 +16,33 @@ Personal site: homepage plus a writing archive, built with plain Hugo (no theme)
 
 ## Local preview
 
+Install Hugo Extended if it is missing. On macOS with Homebrew, run `brew install hugo`.
+
 ```bash
 hugo server --disableFastRender
 ```
 
+The following command includes drafts in the preview at <http://localhost:1313/>.
+
+```bash
+hugo server --buildDrafts --disableFastRender
+```
+
 Production build: `hugo --gc --minify`.
+
+## Post appendices
+
+Place the appendix after the references. Use a stable heading ID to link a term from the body.
+
+```markdown
+See [term](#appendix-term).
+
+## 附录 {#appendix}
+
+### 术语 {#appendix-term}
+```
+
+Hugo includes these headings in the article outline. Following a link highlights the destination heading.
 
 ## Deploy
 

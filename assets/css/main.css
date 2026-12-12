@@ -739,6 +739,13 @@ body {
     margin: 2em 0 0.7em;
     font-weight: 600;
     line-height: 1.45;
+    scroll-margin-top: 1.25rem;
+}
+
+.post-content :is(h2, h3):is([id="appendix"], [id^="appendix-"]):target {
+    outline: 2px solid var(--link);
+    outline-offset: 4px;
+    border-radius: 2px;
 }
 
 .post-content h2 {
