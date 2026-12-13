@@ -7,9 +7,6 @@ draft: false
 image: ""
 categories:
     - 技术杂谈
-tags:
-    - 显存
-    - 性能优化
 authors:
   - "Yukun Zhou"
 type: post

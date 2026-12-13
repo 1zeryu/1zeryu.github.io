@@ -1,12 +1,15 @@
-{{- $pages := where site.RegularPages "Type" "post" -}}
+{{- $pages := where site.RegularPages "Section" "in" (slice "post" "notes") -}}
 {{- $data := slice -}}
 {{- range $pages -}}
+    {{- $url := .RelPermalink -}}
+    {{- if eq .Section "notes" -}}
+        {{- $url = printf "/notes/#%s" (path.Base .File.Dir) -}}
+    {{- end -}}
     {{- $data = $data | append (dict
         "title" .Title
-        "url" .RelPermalink
+        "url" $url
         "date" (.Date.Format "2006-01-02")
-        "tags" (.Params.tags | default slice)
-        "text" (.Plain | htmlUnescape | replaceRE "\\s+" " " | truncate 5000 "")
+        "text" (.Plain | htmlUnescape | replaceRE "\\s+" " " | truncate 20000 "")
     ) -}}
 {{- end -}}
 {{- $data | jsonify -}}

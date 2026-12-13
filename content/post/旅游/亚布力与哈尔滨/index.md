@@ -6,9 +6,6 @@ date: 2026-12-01 23:00:00+0800
 image: ""
 categories:
     - 旅游
-tags:
-    - 东北
-    - 滑雪
 authors:
   - "Yukun Zhou"
 type: post

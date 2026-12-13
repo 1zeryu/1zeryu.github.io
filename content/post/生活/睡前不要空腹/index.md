@@ -6,9 +6,6 @@ date: 2026-10-31 17:20:00+0800
 image: ""
 categories:
     - 随笔
-tags:
-    - 睡眠
-    - 饥饿
 authors:
   - "Yukun Zhou"
 type: post

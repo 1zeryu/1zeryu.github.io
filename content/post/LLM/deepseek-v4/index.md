@@ -7,8 +7,6 @@ image: ""
 categories:
     - 人工智能
     - 中文
-tags:
-    - DeepSeek-V4
 authors:
   - "Yukun Zhou"
 math: true

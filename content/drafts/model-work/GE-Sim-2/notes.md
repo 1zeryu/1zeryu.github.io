@@ -9,9 +9,6 @@ build:
   list: never
 categories:
   - 人工智能
-tags:
-  - GE-Sim 2.0
-  - 具身智能
 authors:
   - "Yukun Zhou"
 type: post

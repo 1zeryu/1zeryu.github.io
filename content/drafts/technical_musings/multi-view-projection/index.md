@@ -8,14 +8,6 @@ draft: true
 image: ""
 categories:
     - 技术杂谈
-tags:
-    - 多视角投影
-    - 相机标定
-    - 手眼标定
-    - 骨架渲染
-    - 坐标系
-    - 机器人数据
-    - 具身智能
 authors:
   - "Yukun Zhou"
 type: post

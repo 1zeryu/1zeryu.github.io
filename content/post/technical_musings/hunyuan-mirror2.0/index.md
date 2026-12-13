@@ -7,9 +7,6 @@ image: ""
 categories:
     - 人工智能
     - 中文
-tags:
-    - 3D重建
-    - Hunyuan-Mirror
 authors:
   - "Yukun Zhou"
 math: true

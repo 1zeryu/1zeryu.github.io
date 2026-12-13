@@ -7,8 +7,6 @@ draft: true
 categories:
     - algorithm
     - 中文
-tags:
-    - 趣谈
 authors:
   - "Yukun Zhou"
 type: post

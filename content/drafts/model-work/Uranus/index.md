@@ -8,9 +8,6 @@ image: ""
 categories:
     - 人工智能
     - 中文
-tags:
-    - Uranus
-    - 具身智能
 authors:
   - "Yukun Zhou"
 type: post

@@ -7,9 +7,6 @@ draft: false
 image: ""
 categories:
     - 技术杂谈
-tags:
-    - 视频编码
-    - 数据基建
 authors:
   - "Yukun Zhou"
 type: post

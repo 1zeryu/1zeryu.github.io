@@ -7,9 +7,6 @@ draft: false
 image: ""
 categories:
   - 技术杂谈
-tags:
-  - 云原生
-  - 评测系统
 authors:
   - "Yukun Zhou"
 type: post

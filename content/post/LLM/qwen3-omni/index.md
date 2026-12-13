@@ -7,9 +7,6 @@ image: "" # 如果有封面图，可以将图片放在同一目录下并在此�
 categories:
     - 人工智能
     - 中文
-tags:
-    - Qwen3-Omni
-    - 多模态
 authors:
   - "Yukun Zhou"
 ---

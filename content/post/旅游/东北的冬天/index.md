@@ -6,8 +6,6 @@ date: 2026-11-30 09:00:00+0800
 image: ""
 categories:
     - 旅游
-tags:
-    - 东北
 authors:
   - "Yukun Zhou"
 type: post

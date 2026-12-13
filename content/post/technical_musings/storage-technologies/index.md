@@ -7,10 +7,6 @@ draft: false
 image: ""
 categories:
     - 技术杂谈
-tags:
-    - 存储技术
-    - 数据基建
-    - Lance
 authors:
   - "Yukun Zhou"
 type: post

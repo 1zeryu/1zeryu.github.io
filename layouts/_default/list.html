@@ -3,7 +3,7 @@
         <h1 class="page-title">{{ .Title }}</h1>
         {{ with .Params.description }}<p class="page-desc">{{ . }}</p>{{ end }}
         {{- if eq .Kind "term" }}
-        <p class="page-meta">{{ len .Pages }} posts · <a href="{{ "/tags/" | relURL }}">All tags</a></p>
+        <p class="page-meta">{{ len .Pages }} posts</p>
         {{- end }}
     </header>
 

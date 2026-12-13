@@ -30,13 +30,6 @@
             {{ .Content }}
         </div>
 
-        {{- with .Params.tags }}
-        <footer class="post-footer">
-            <span class="meta-label">Tags</span>
-            {{ range . }}<a class="post-tag" href="{{ printf "/tags/%s/" (urlize .) | relURL }}">{{ . }}</a>{{ end }}
-        </footer>
-        {{- end }}
-
         {{- $older := .PrevInSection }}
         {{- $newer := .NextInSection }}
         {{- if or $older $newer }}

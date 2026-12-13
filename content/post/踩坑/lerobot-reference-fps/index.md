@@ -7,8 +7,6 @@ draft: false
 image: ""
 categories:
     - bug
-tags:
-    - lerobot
 authors:
   - "Yukun Zhou"
 type: post

@@ -11,9 +11,8 @@ hasCJKLanguage = true
 
 # No theme: layouts live in ./layouts
 
-# Tags are keywords, categories are broad groupings
+# Categories are broad groupings; tags stay as plain front matter labels
 [taxonomies]
-tag = "tags"
 category = "categories"
 
 # searchindex.json feeds the client-side search page

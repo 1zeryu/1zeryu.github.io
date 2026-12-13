@@ -7,10 +7,6 @@ image: ""
 categories:
     - algorithm
     - 中文
-tags:
-    - SMD
-    - 蒸馏
-    - 流匹配
 authors:
   - "Yukun Zhou"
 math: true

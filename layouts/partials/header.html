@@ -4,5 +4,6 @@
         {{- range site.Menus.main }}
         <a href="{{ .URL | relURL }}">{{ .Name }}</a>
         {{- end }}
+        <button class="search-toggle" type="button" aria-expanded="false">Search</button>
     </nav>
 </header>

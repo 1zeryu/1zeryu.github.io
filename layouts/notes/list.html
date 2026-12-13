@@ -1,0 +1,40 @@
+{{ define "main" }}
+    {{- $notes := where site.RegularPages "Section" "notes" -}}
+    <header class="page-header">
+        <h1 class="page-title">{{ .Title }}</h1>
+        {{ with .Params.description }}<p class="page-desc">{{ . }}</p>{{ end }}
+    </header>
+
+    <ul class="note-list">
+        {{ range $notes.ByDate.Reverse }}
+        {{- $id := path.Base .File.Dir -}}
+        <li class="note-item" id="{{ $id }}">
+            <details>
+                <summary class="note-summary">
+                    <time class="entry-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+                    <span class="entry-title">{{ .Title }}</span>
+                </summary>
+                <div class="note-body">
+                    <div class="post-content">{{ .Content }}</div>
+                </div>
+            </details>
+        </li>
+        {{ end }}
+    </ul>
+
+    {{/* 从搜索结果跳到某篇随笔时，直接把对应条目展开 */}}
+    <script>
+        (function () {
+            function openTarget() {
+                var id = decodeURIComponent(location.hash.slice(1));
+                if (!id) return;
+                var item = document.getElementById(id);
+                if (!item) return;
+                var details = item.querySelector("details");
+                if (details) details.open = true;
+            }
+            openTarget();
+            window.addEventListener("hashchange", openTarget);
+        })();
+    </script>
+{{ end }}

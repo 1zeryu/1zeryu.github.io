@@ -6,9 +6,6 @@ date: 2026-10-13 21:31:00+0800
 image: ""
 categories:
     - 随笔
-tags:
-    - AI行业
-    - 娱乐产业
 authors:
   - "Yukun Zhou"
 ---

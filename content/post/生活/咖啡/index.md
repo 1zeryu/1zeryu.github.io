@@ -7,9 +7,6 @@ image: ""
 categories:
     - 生活
     - 中文
-tags:
-    - 咖啡
-    - 睡眠
 authors:
   - "Yukun Zhou"
 type: post

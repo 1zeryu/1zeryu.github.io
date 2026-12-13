@@ -7,11 +7,6 @@ image: ""
 categories:
     - 生活
     - 中文
-tags:
-    - 公司
-    - 创业
-    - 法律
-    - 公司法
 authors:
   - "Yukun Zhou"
 type: post
