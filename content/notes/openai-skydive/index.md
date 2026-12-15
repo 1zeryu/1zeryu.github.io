@@ -6,7 +6,7 @@ draft: false
 
 参考：[OpenAI 发布页：Meet Skydive](https://openai.com/index/meet-skydive/)
 
-Skydive 是 ChatGPT macOS 桌面端里的新电脑操控界面，说话或打字就能让它看屏幕、点击、输入、在各个应用里操作。本质上是 CUA（Computer-Using Agent）的产品化升级。官方称它比 ChatGPT 现有的电脑操控快 10 倍以上，响应时间 Default 档快 17 倍、Fastest 档快 26 倍；从官方提供的相应视频中，平均的响应频率是 5Hz，响应间隔在 170ms 到 300ms 之间。
+本质上是 CUA（Computer-Using Agent）的产品化升级。官方称它比 ChatGPT 现有的电脑操控快 10 倍以上，响应时间 Default 档快 17 倍、Fastest 档快 26 倍；从官方提供的相应视频中，平均的响应频率是 5Hz，响应间隔在 170ms 到 300ms 之间。
 
 这个改变和 [GPT-6.3 Astra](https://1zeryu.github.io/notes/#gpt-6-3-astra) 的原生多模态能力相关，之前的 CUA 操控电脑是"截图、发给模型、再截图"的循环，模型看到的是离散的静态图。Skydive 把整个桌面的实时视频流直接送给模型，语音也直接作为音频 Token 输入，不再先转写成文字。于是它在执行动作的过程中也能持续看到屏幕，能感知时间的流逝，也能边听边做、不必等一句话说完。
 
