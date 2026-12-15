@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="722" viewBox="0 0 960 722" role="img" aria-labelledby="title desc">
+  <title id="title">The Pelican Express</title>
+  <desc id="desc">A white pelican with a long golden bill pedals a coral bicycle along the coast, against a sea-green sky and a setting sun.</desc>
+  <defs>
+    <pattern id="paper" width="23" height="19" patternUnits="userSpaceOnUse">
+      <path d="M2 4h1m9 9h1m7-7h1M5 17h1" stroke="#8c745e" stroke-opacity=".17" stroke-linecap="round"/>
+    </pattern>
+    <clipPath id="sky"><circle cx="493" cy="352" r="247"/></clipPath>
+    <g id="wheel">
+      <circle r="114" fill="#f8eed8" fill-opacity=".82" stroke="#203b3e" stroke-width="13"/>
+      <circle r="105" fill="none" stroke="#c6a882" stroke-width="2"/>
+      <circle r="101" fill="none" stroke="#527774" stroke-width="1.5"/>
+      <g fill="none" stroke="#527774" stroke-width="1.25" opacity=".82">
+        <path id="spoke-pair" d="M-6-4 0-100M6 4 0 100"/>
+        <use href="#spoke-pair" transform="rotate(30)"/><use href="#spoke-pair" transform="rotate(60)"/>
+        <use href="#spoke-pair" transform="rotate(90)"/><use href="#spoke-pair" transform="rotate(120)"/>
+        <use href="#spoke-pair" transform="rotate(150)"/>
+      </g>
+      <circle r="9" fill="#e9ab66" stroke="#203b3e" stroke-width="3"/>
+      <circle r="3" fill="#203b3e"/>
+    </g>
+    <path id="frame" d="M260 501 363 378 424 501 260 501M424 501 593 398 363 378M424 501l-64-130M592 397l-13-29m13 29c19 44 48 79 105 104"/>
+    <path id="neck" d="M283 311q-23 1-40-12 9 25 40 39c20 29 68 43 111 37 49-6 77-32 90-72 9-29 19-55 47-74l31-24c11-11 12-26 3-38-12-17-36-22-58-13-33 13-53 42-68 75-19 41-40 60-72 61-33 1-57 10-84 21Z"/>
+    <path id="wing" d="M463 286c-22-7-45-3-76 12-25 12-50 22-73 18 11 15 26 23 48 25-6 4-14 6-22 6 26 12 53 7 74-7 22-15 33-33 49-54Z"/>
+  </defs>
+
+  <!-- Paper and coastal backdrop -->
+  <path fill="#f9efd9" d="M0 0h960v722H0z"/>
+  <path fill="url(#paper)" d="M0 0h960v722H0z"/>
+  <rect x="22" y="22" width="916" height="678" rx="4" fill="none" stroke="#b49a77"/>
+  <circle cx="493" cy="352" r="254" fill="none" stroke="#7f9b88" stroke-width="1"/>
+  <g clip-path="url(#sky)">
+    <path fill="#a9cbc0" d="M240 100h510v510H240z"/>
+    <circle cx="662" cy="269" r="69" fill="#efb260"/>
+    <g fill="none" stroke="#f9efd9" stroke-width="2" stroke-linecap="round" opacity=".85">
+      <path d="M286 231h69m-55 9h99m-82 9h20m208 26h118m-64 10h133m-92 10h73m-25 10h51"/>
+      <path d="M352 180q9-8 18 1 10-9 19-4m22 18q5-6 11 0 5-5 11-3"/>
+    </g>
+    <path d="M240 355q32-7 64 1t64 0 64 0 64 0 64 0 64 0 64 0 64 0v253H240Z" fill="#81aa9e"/>
+    <path d="M240 401q32-7 64 1t64 0 64 0 64 0 64 0 64 0 64 0 64 0v207H240Z" fill="#6a978d"/>
+    <path d="M240 469q32-7 64 1t64 0 64 0 64 0 64 0 64 0 64 0 64 0v139H240Z" fill="#58857e"/>
+    <g fill="none" stroke="#dddfc5" stroke-width="1.6" stroke-linecap="round" opacity=".85">
+      <path d="M273 377h46m24 9h23m132 0h29m141-9h44m-97 57h25m-333 8h47m54-13h37m15 50h66m-29 22h16m39-51h29m-62 103h47m66-24h33m60-50h29"/>
+    </g>
+    <circle cx="493" cy="352" r="247" fill="url(#paper)"/>
+  </g>
+  <g fill="none" stroke="#76988b" stroke-width="2.2" stroke-linecap="round">
+    <path d="M126 315h66m-80 15h43m16 0h43m-79 16h37m612 23h62m-39 14h56"/>
+    <path d="M786 260q10-9 20 1 11-9 21-3m8 25q6-6 13 1 7-6 13-2"/>
+  </g>
+  <ellipse cx="478" cy="620" rx="361" ry="7" fill="#d2bc98" opacity=".65"/>
+  <path d="M88 620h784" stroke="#b49a77" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- Wheels, chain and far leg -->
+  <use href="#wheel" x="260" y="501"/>
+  <use href="#wheel" x="697" y="501"/>
+  <path d="M260 490l164-13a24 24 0 0 1 0 48l-164-13a11 11 0 0 1 0-22Z" fill="#edc080" fill-opacity=".64" stroke="#203b3e" stroke-width="3"/>
+  <path d="m424 501 35-41h24" fill="none" stroke="#203b3e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M397 355q19 20 46 30l-7 59c10 1 39 6 48 14 6 5 0 9-9 9l-47-6q-12-2-10-12l6-55q-31-8-46-27Z" fill="#c7804e" stroke="#203b3e" stroke-width="3.2" stroke-linejoin="round"/>
+
+  <!-- Bicycle frame and handlebars -->
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <use href="#frame" stroke="#203b3e" stroke-width="15"/>
+    <use href="#frame" stroke="#d9624f" stroke-width="9"/>
+    <path d="M276 484l81-96m33-6 160 14m-105 89 128-78m49 42q24 28 55 43" stroke="#f6aa7d" stroke-width="2"/>
+    <path d="m363 378-10-25m226 15-13-29 24-13h23" stroke="#203b3e" stroke-width="8"/>
+    <path d="m362 374-8-20m223 10-10-24 23-14" stroke="#b9cfbd" stroke-width="3"/>
+    <path d="M611 326h16q14 0 14 12t-14 12h-13" stroke="#203b3e" stroke-width="7"/>
+    <path d="M608 326h20" stroke="#bd805c" stroke-width="5"/>
+    <path d="M612 331q-11 24-32 29-10 2-13 12" stroke="#203b3e" stroke-width="1.8"/>
+  </g>
+  <path d="M329 347q18 3 36 1l21-2q7 0 4 5c-4 9-22 13-37 9l-24-6q-7-3 0-7Z" fill="#203b3e"/>
+  <circle cx="424" cy="501" r="22" fill="#e7af69" stroke="#203b3e" stroke-width="3.5"/>
+  <circle cx="424" cy="501" r="13" fill="#f8eed8" stroke="#203b3e" stroke-width="2"/>
+  <path d="m424 501-35 38h-25" fill="none" stroke="#203b3e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="424" cy="501" r="4" fill="#203b3e"/>
+
+  <!-- Near leg and webbed foot -->
+  <path d="M359 353c9-8 24-3 33 5l34 38q9 10 1 23l-42 89c-2 5 3 10 10 13l20 10q7 5-2 9-7 2-15 0l-31-5q-11-2-10-13l46-108q2-5-1-8l-37-31q-14-12-6-22Z" fill="#eaaa63" stroke="#203b3e" stroke-width="3.8" stroke-linejoin="round"/>
+  <path d="m409 423-38 89m16 17 18 6m-26-1 14 5" fill="none" stroke="#b3704d" stroke-width="2" stroke-linecap="round"/>
+  <path d="M365 541h30" stroke="#203b3e" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Plumage and the pelican's distinctive bill -->
+  <use href="#neck" fill="#fffae9" stroke="#203b3e" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M276 331c29 18 59 24 97 22 49-4 80-21 97-59 11-26 22-50 44-66l22-13 14 1c-32 22-53 51-66 87-13 40-41 66-90 72-43 6-91-8-111-37Z" fill="#e6dbc0"/>
+  <path d="M451 246c13-30 33-57 53-67" fill="none" stroke="#fffdf4" stroke-width="5" stroke-linecap="round"/>
+  <path d="M523 203c19-2 43-2 73-2l152 6q6 0 2 5c-26 28-110 51-160 44-31-4-48-16-67-53Z" fill="#eda468" stroke="#203b3e" stroke-width="3.8" stroke-linejoin="round"/>
+  <path d="M548 224c36 24 103 27 164 0-38 25-128 43-164 0Z" fill="#d27b55" opacity=".7"/>
+  <path d="M528 190q20-16 48-11c55 10 112 19 170 24 8 1 9 5 4 9-71 7-137 5-193 1-14-1-24-9-29-23Z" fill="#f4bd6b" stroke="#203b3e" stroke-width="3.8" stroke-linejoin="round"/>
+  <path d="M559 187c52 5 101 16 160 18" fill="none" stroke="#ffe2a0" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M733 203q12 1 17 2c4 1 3 5 0 7l-10 1q5-5-7-10Z" fill="#b66146"/>
+  <path d="M528 190q9-7 21-9m-47 28q-5 4-11 5m2-20q10-10 22-10" fill="none" stroke="#203b3e" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="519" cy="187" r="7.8" fill="#203b3e"/>
+  <circle cx="521.5" cy="184.5" r="2.5" fill="#fffaf0"/>
+  <path d="M489 159q-5-7-16-5 8 4 9 10-6-4-15-1 6 1 9 5" fill="none" stroke="#203b3e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <use href="#neck" fill="none" stroke="#203b3e" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Hide the head outline where the bill joins -->
+  <path d="M545 191q10-7 26-8l-7 28-13-1Z" fill="#f4bd6b"/>
+  <path d="M549 184q10-5 22-5m-16 33 13 2" fill="none" stroke="#203b3e" stroke-width="3.5" stroke-linecap="round"/>
+  <use href="#wing" fill="#f4e9d0" stroke="#203b3e" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M317 320c18 5 46-1 66-9-10 10-15 13-23 16 13 0 26-4 34-8-7 10-15 15-29 20-19-1-36-7-48-19Zm26 27q26 5 49-8c-9 10-25 15-40 11Z" fill="#456568"/>
+  <path d="M388 308q25-15 53-17m-39 29q15-8 25-17m-133 38q14 10 31 15" fill="none" stroke="#a98e76" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Letterpress-style captions -->
+  <g fill="#203b3e" text-anchor="middle">
+    <text x="480" y="83" font-family="Georgia, 'Times New Roman', serif" font-size="45" font-weight="bold" letter-spacing="3">THE PELICAN EXPRESS</text>
+    <text x="480" y="664" font-family="Arial, sans-serif" font-size="12" font-weight="bold" letter-spacing="4">TWO WHEELS • ONE VERY LONG BILL</text>
+  </g>
+  <g fill="#d9624f">
+    <path d="m160 67 6 6-6 6-6-6Zm640 0 6 6-6 6-6-6Z"/>
+    <path d="M230 659h48v1h-48zm452 0h48v1h-48z"/>
+  </g>
+</svg>

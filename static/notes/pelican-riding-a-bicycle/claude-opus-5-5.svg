@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 620" width="760" height="620" role="img" aria-labelledby="title desc">
+  <title id="title">海风顺行 · Pelican on a bicycle</title>
+  <desc id="desc">一只系着红围巾的白鹈鹕骑着青绿色自行车沿海岸前行。它用翅尖扶着车把，两只橙色脚蹼一上一下踩着踏板。</desc>
+  <defs>
+    <path id="spoke" d="M0 -78V78"/>
+    <g id="wheel">
+      <circle r="83" fill="#fff8df" stroke="#253f45" stroke-width="10"/>
+      <circle r="75" fill="#eaf0df" stroke="#a5bcb1" stroke-width="2"/>
+      <g stroke="#9bb5ad" stroke-width="1.8"><use href="#spoke"/><use href="#spoke" transform="rotate(22.5)"/><use href="#spoke" transform="rotate(45)"/><use href="#spoke" transform="rotate(67.5)"/><use href="#spoke" transform="rotate(90)"/><use href="#spoke" transform="rotate(112.5)"/><use href="#spoke" transform="rotate(135)"/><use href="#spoke" transform="rotate(157.5)"/></g>
+      <circle r="7" fill="#f4b34a" stroke="#253f45" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect width="760" height="620" rx="30" fill="#f9efd8"/>
+  <circle cx="542" cy="155" r="71" fill="#f6cb72"/>
+  <g fill="none" stroke="#72938a" stroke-width="3.2" stroke-linecap="round"><path d="M121 153q11 -3 19 6 6 -13 19 -14m447 91q10 -3 17 5 5 -11 16 -12"/></g>
+  <path d="M0 367q104 -28 216 -8t225 -3 159 -5 160 -5v106H0" fill="#c6dfd3"/>
+  <g fill="none" stroke="#f9efd8" stroke-width="3" stroke-linecap="round"><path d="M26 383h61m14 -6h21m505 -8h76m-56 12h24M51 408h44m568 -2h43"/></g>
+  <path d="M0 446q188 -22 391 -3t369 -5v153q0 29 -30 29H30q-30 0 -30 -30Z" fill="#eddfbd"/>
+  <ellipse cx="377" cy="546" rx="260" ry="10" fill="#cebea0"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <use href="#wheel" transform="translate(208 457)"/><use href="#wheel" transform="translate(541 457)"/>
+    <!-- Rear crank and the far webbed foot -->
+    <path d="M356 450l-25 -28" fill="none" stroke="#536e6a" stroke-width="7"/>
+    <path d="M308 420h41" stroke="#253f45" stroke-width="8"/>
+    <path d="M265 295q-4 24 23 44l28 28 -9 35q-7 7 -5 13 13 5 24 1l18 1q4 -5 -4 -8l-17 -8 12 -40q1 -5 -5 -11l-43 -55Z" fill="#d88844" stroke="#37494a" stroke-width="4"/>
+    <!-- Enamel step-through frame -->
+    <g fill="none"><path d="M208 457l97 -113 51 106 -148 7m148 -7q61 6 133 -107m-184 1 30 45q18 25 41 18 47 -15 107 -84m-7 -26 65 160" stroke="#253f45" stroke-width="13"/><path d="M208 457l97 -113 51 106 -148 7m148 -7q61 6 133 -107m-184 1 30 45q18 25 41 18 47 -15 107 -84m-7 -26 65 160" stroke="#36988a" stroke-width="7"/>
+    <path d="M305 344l-13 -31m184 -16 -8 -18 25 -7" stroke="#38595a" stroke-width="7"/><path d="M484 274l15 -4" stroke="#253f45" stroke-width="10"/>
+    <path d="M124 432q20 -74 98 -70m233 72q20 -82 103 -67" stroke="#253f45" stroke-width="7"/><path d="M124 432q20 -74 98 -70m233 72q20 -82 103 -67" stroke="#e5b05e" stroke-width="3"/></g>
+    <path d="M265 307q9 -6 24 -2l26 3q9 5 -2 10l-39 2q-16 0 -9 -13Z" fill="#885744" stroke="#253f45" stroke-width="4"/>
+    <circle cx="356" cy="450" r="18" fill="#f6d184" stroke="#253f45" stroke-width="5"/><path d="M356 450l27 28" stroke="#253f45" stroke-width="7"/><path d="M363 480h45" stroke="#253f45" stroke-width="9"/>
+    <!-- Near leg bends to the lower pedal -->
+    <path d="M292 286q-5 37 18 61l52 52 9 63q-7 5 -8 11 10 5 20 1 11 4 16 0l10 1q4 -5 -4 -9l-19 -9 -7 -66q0 -5 -7 -12l-42 -52 -9 -40Z" fill="#efab53" stroke="#253f45" stroke-width="4"/><path d="M385 466l14 8m-24 -7 8 7" fill="none" stroke="#bf763b" stroke-width="2"/>
+    <!-- Swept tail, folded neck and crested head share one silhouette -->
+    <path d="M325 223q23 -6 22 -41l-1 -47q-2 -33 17 -49l-14 1q7 -13 25 -16l-7 -6q17 -4 33 5 33 3 42 32 4 16 -5 33l-26 26q-13 16 -7 48 9 47 -22 80 -32 36 -87 26 -57 -7 -93 -48l-47 -50q26 6 49 17l-32 -33q41 10 71 22 42 12 82 0Z" fill="#fffaf0" stroke="#253f45" stroke-width="5"/>
+    <path d="M177 211q36 18 60 39 -26 -9 -42 -19l18 19 -37 -22 24 29q38 41 88 49 -54 -23 -70 -56Z" fill="#50686a"/>
+    <path d="M367 140q-8 39 2 63m5 -46q-3 18 0 31" fill="none" stroke="#d2d9c9" stroke-width="4"/>
+    <!-- Bill with the characteristic deep gular pouch -->
+    <path d="M415 119q33 -2 79 8l108 22q-18 13 -53 28 -53 25 -86 12 -31 -12 -48 -51Z" fill="#efa461" stroke="#253f45" stroke-width="4.5"/>
+    <path d="M432 147q18 30 45 34m-22 -30q17 21 37 25" fill="none" stroke="#d88751" stroke-width="3"/>
+    <path d="M416 112q22 -5 45 0l134 29q15 3 12 11l-6 8 -3 -10q-94 -2 -178 -18 -12 -6 -4 -20Z" fill="#f8cc71" stroke="#253f45" stroke-width="4.5"/>
+    <path d="M435 117l10 1" stroke="#a9753e" stroke-width="3"/><circle cx="406" cy="103" r="6" fill="#253f45"/><circle cx="408" cy="101" r="1.8" fill="white"/>
+    <!-- Scarf streams opposite the direction of travel -->
+    <path d="M353 183q-30 -25 -60 -15t-58 -4l13 15 -14 4q35 16 68 1 23 -8 48 11Z" fill="#d95e49" stroke="#253f45" stroke-width="4"/><path d="M347 178q24 9 52 -2l3 14q-29 13 -56 2Z" fill="#e77759" stroke="#253f45" stroke-width="4"/>
+    <!-- Wing extended to the handgrip -->
+    <path d="M254 236q27 -25 64 -12 32 12 68 30 39 16 97 12 12 -1 10 5 -1 5 -17 9l9 1q2 7 -19 9 -63 5 -114 -10 -39 -12 -69 -15" fill="#f3f0df" stroke="#253f45" stroke-width="4.5"/><path d="M304 242q55 34 115 37m-70 -32q42 20 86 24" fill="none" stroke="#b7c7bd" stroke-width="3"/>
+    <g stroke="#829f94" stroke-width="3" fill="none"><path d="M102 284h55m-74 13h39m-5 14h46"/></g>
+  </g>
+</svg>
